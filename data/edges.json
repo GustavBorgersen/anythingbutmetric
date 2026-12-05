@@ -338,5 +338,15 @@
     "source_quote": "That's twice the height of St Paul's Cathedral in London,",
     "date_scraped": "2026-04-19",
     "verified": false
+  },
+  {
+    "id": "e035",
+    "from": "indonesia_wildfire_land",
+    "to": "wales",
+    "factor": 1.4,
+    "source_url": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo?at_medium=RSS&at_campaign=rss",
+    "source_quote": "Satellite monitoring suggests that 2.9 million hectares of land has been burned - around 1.4 times the size of Wales - sending a haze of air pollution across swathes of south-east Asia.",
+    "date_scraped": "2026-12-05",
+    "verified": false
   }
 ]
