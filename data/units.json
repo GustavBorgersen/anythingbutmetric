@@ -868,5 +868,17 @@
     "tags": [
       "renewable energy"
     ]
+  },
+  {
+    "id": "indonesia_wildfire_land",
+    "label": "Indonesia Wildfire Land",
+    "emoji": "🔥",
+    "aliases": [
+      "2.9 million hectares of land"
+    ],
+    "tags": [
+      "area",
+      "disaster"
+    ]
   }
 ]
