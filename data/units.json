@@ -868,5 +868,18 @@
     "tags": [
       "renewable energy"
     ]
+  },
+  {
+    "id": "auchtertool_data_centre",
+    "label": "Auchtertool Data Centre",
+    "emoji": "🏢",
+    "aliases": [
+      "auchtertool data centre",
+      "site at auchtertool"
+    ],
+    "tags": [
+      "building",
+      "infrastructure"
+    ]
   }
 ]
