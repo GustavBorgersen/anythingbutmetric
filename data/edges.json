@@ -338,5 +338,15 @@
     "source_quote": "That's twice the height of St Paul's Cathedral in London,",
     "date_scraped": "2026-04-19",
     "verified": false
+  },
+  {
+    "id": "e035",
+    "from": "crocodile_ancestor",
+    "to": "small_cat",
+    "factor": 1.0,
+    "source_url": "https://www.theguardian.com/us-news/2026/dec/11/crocodile-ancestor-cat-idaho-discovery",
+    "source_quote": "A crocodile ancestor the size of a house cat hunted small animals 100m years ago on land in what today is Idaho – rather than prowl swamps, marshes and other waters like its modern descendants, according to a new study describing North America’s first known example of a rare species previously only found in Asia and Europe.",
+    "date_scraped": "2026-12-11",
+    "verified": false
   }
 ]

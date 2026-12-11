@@ -868,5 +868,17 @@
     "tags": [
       "renewable energy"
     ]
+  },
+  {
+    "id": "crocodile_ancestor",
+    "label": "Crocodile Ancestor",
+    "emoji": "🐊",
+    "aliases": [
+      "crocodile ancestor",
+      "predator"
+    ],
+    "tags": [
+      "animal"
+    ]
   }
 ]
