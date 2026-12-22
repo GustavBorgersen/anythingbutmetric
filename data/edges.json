@@ -338,5 +338,15 @@
     "source_quote": "That's twice the height of St Paul's Cathedral in London,",
     "date_scraped": "2026-04-19",
     "verified": false
+  },
+  {
+    "id": "e035",
+    "from": "frozen_lagoons_snowman",
+    "to": "manhattan_island",
+    "factor": 1.0,
+    "source_url": "https://www.livescience.com/planet-earth/arctic/14-mile-long-siberian-snowman-stands-out-along-russian-coastline-earth-from-space",
+    "source_quote": "The festive figure, located along Russia's Chukchi Peninsula, is around the size of Manhattan.",
+    "date_scraped": "2026-12-22",
+    "verified": false
   }
 ]

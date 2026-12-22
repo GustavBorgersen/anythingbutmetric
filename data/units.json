@@ -868,5 +868,18 @@
     "tags": [
       "renewable energy"
     ]
+  },
+  {
+    "id": "frozen_lagoons_snowman",
+    "label": "Frozen Lagoons Snowman",
+    "emoji": "⛄",
+    "aliases": [
+      "snowman",
+      "festive figure"
+    ],
+    "tags": [
+      "nature",
+      "geography"
+    ]
   }
 ]
