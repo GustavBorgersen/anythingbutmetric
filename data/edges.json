@@ -338,5 +338,15 @@
     "source_quote": "That's twice the height of St Paul's Cathedral in London,",
     "date_scraped": "2026-04-19",
     "verified": false
+  },
+  {
+    "id": "e035",
+    "from": "shipping_container",
+    "to": "football_pitch",
+    "factor": 30.0,
+    "source_url": "https://www.newscientist.com/article/2601148-2027-will-be-the-year-batteries-start-providing-much-of-your-power/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+    "source_quote": "On a former coal plant site the size of 30 football pitches in Yorkshire, UK, workers have been pouring concrete, laying cable and preparing to install up to 500 shipping containers of lithium-ion batteries.",
+    "date_scraped": "2026-12-23",
+    "verified": false
   }
 ]
