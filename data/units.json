@@ -868,5 +868,17 @@
     "tags": [
       "renewable energy"
     ]
+  },
+  {
+    "id": "national_trust_land_wildfires",
+    "label": "National Trust Land Wildfires",
+    "emoji": "🔥",
+    "aliases": [
+      "National Trust land",
+      "wildfires"
+    ],
+    "tags": [
+      "area"
+    ]
   }
 ]

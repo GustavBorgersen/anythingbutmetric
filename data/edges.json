@@ -338,5 +338,15 @@
     "source_quote": "That's twice the height of St Paul's Cathedral in London,",
     "date_scraped": "2026-04-19",
     "verified": false
+  },
+  {
+    "id": "e035",
+    "from": "national_trust_land_wildfires",
+    "to": "football_pitch",
+    "factor": 1344.0,
+    "source_url": "https://www.dailymail.com/sciencetech/article-16396093/National-Trust-British-wildlife-struggling-year.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "source_quote": "More than 960 hectares of National Trust land, equivalent to 1,344 football pitches, went up in flames as wildfires swept through precious habitats.",
+    "date_scraped": "2026-12-28",
+    "verified": false
   }
 ]
