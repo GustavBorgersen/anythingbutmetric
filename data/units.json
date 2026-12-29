@@ -868,5 +868,18 @@
     "tags": [
       "renewable energy"
     ]
+  },
+  {
+    "id": "national_trust_land",
+    "label": "National Trust Land",
+    "emoji": "🏞️",
+    "aliases": [
+      "national trust land",
+      "land"
+    ],
+    "tags": [
+      "area",
+      "land"
+    ]
   }
 ]
