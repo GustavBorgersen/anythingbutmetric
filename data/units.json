@@ -868,5 +868,18 @@
     "tags": [
       "renewable energy"
     ]
+  },
+  {
+    "id": "forestry_england_total_area",
+    "label": "Forestry England Total Area",
+    "emoji": "🌲",
+    "aliases": [
+      "total area",
+      "total area covered"
+    ],
+    "tags": [
+      "area",
+      "land"
+    ]
   }
 ]

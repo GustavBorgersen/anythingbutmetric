@@ -338,5 +338,25 @@
     "source_quote": "That's twice the height of St Paul's Cathedral in London,",
     "date_scraped": "2026-04-19",
     "verified": false
+  },
+  {
+    "id": "e035",
+    "from": "forestry_england_total_area",
+    "to": "football_pitch",
+    "factor": 1400.0,
+    "source_url": "https://www.bbc.co.uk/news/articles/c68j4d3g3z30o?at_medium=RSS&at_campaign=rss",
+    "source_quote": "The total area covered is equivalent to 1,400 football pitches.",
+    "date_scraped": "2026-12-30",
+    "verified": false
+  },
+  {
+    "id": "e036",
+    "from": "international_space_station",
+    "to": "car",
+    "factor": 280.0,
+    "source_url": "https://www.dailymail.com/sciencetech/article-16401463/Inside-Nasa-plan-destroy-ISS-astronauts.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "source_quote": "With a mass of 450,000 kilograms - about the same as 280 family cars - the ISS will slowly fall out of orbit if it isn't being periodically boosted upwards.",
+    "date_scraped": "2026-12-30",
+    "verified": false
   }
 ]
