@@ -338,5 +338,15 @@
     "source_quote": "That's twice the height of St Paul's Cathedral in London,",
     "date_scraped": "2026-04-19",
     "verified": false
+  },
+  {
+    "id": "e035",
+    "from": "international_space_station",
+    "to": "car",
+    "factor": 280.0,
+    "source_url": "https://www.dailymail.com/sciencetech/article-16401463/Inside-Nasa-plan-destroy-ISS-astronauts.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "source_quote": "With a mass of 450,000 kilograms - about the same as 280 family cars - the ISS will slowly fall out of orbit if it isn't being periodically boosted upwards.",
+    "date_scraped": "2026-12-31",
+    "verified": false
   }
 ]
